@@ -1,6 +1,7 @@
 public class Elevador {
     private int andar = 1;
     private boolean porta = true;
+    private int andarMaximo = 10;
 
     public int getAndar()
     {
@@ -9,7 +10,7 @@ public class Elevador {
 
     public void subirAndar()
     {
-        if (!this.porta && this.andar < 10)
+        if (!this.porta && this.andar < this.andarMaximo)
         {
             this.andar++;
             System.out.println("Você está no andar: " + this.andar);
